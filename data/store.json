@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:27:30.864Z",
+  "updatedAt": "2026-12-29T09:27:47.258Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -490,7 +490,7 @@
       "cart": [],
       "draftCheckout": {},
       "draftProduct": {},
-      "selectedCategoryId": "cat-home"
+      "selectedCategoryId": "cat-audio"
     },
     "telegram:admin": {
       "key": "telegram:admin",
@@ -1109,6 +1109,52 @@
         ]
       ],
       "createdAt": "2026-12-29T09:27:30.864Z"
+    },
+    {
+      "id": "msg-b924da81",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "صوتی و دیجیتال",
+      "createdAt": "2026-12-29T09:27:47.257Z"
+    },
+    {
+      "id": "msg-ff5db942",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "صوتی و دیجیتال\nتجهیزات صوتی مینیمال و محصولات دانلودی\n\nتعداد 2 محصول در این دسته پیدا شد:",
+      "buttons": [
+        [
+          {
+            "text": "فایل و راهنما",
+            "callbackData": "cat:cat-digital-guides"
+          }
+        ],
+        [
+          {
+            "text": "هدفون بی‌سیم ذغالی استودیو · ۳٬۴۵۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-headphones"
+          }
+        ],
+        [
+          {
+            "text": "قالب جامع مدیریت فروشگاه و مالی (دیجیتال) · ۲۹۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-notion-kit"
+          }
+        ],
+        [
+          {
+            "text": "بازگشت",
+            "callbackData": "shop:root"
+          },
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T09:27:47.258Z"
     }
   ]
 }
