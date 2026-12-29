@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:29:49.422Z",
+  "updatedAt": "2026-12-29T08:30:02.292Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -27,7 +27,7 @@
     "githubRepo": "hamid-mousavi/my-shop-data",
     "githubBranch": "main",
     "githubDataPath": "data/store.json",
-    "webhookBaseUrl": "https://your-shop.workers.dev"
+    "webhookBaseUrl": "https://bazarak-tawny.vercel.app/"
   },
   "categories": [
     {
