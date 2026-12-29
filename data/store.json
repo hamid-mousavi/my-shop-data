@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:25:50.527Z",
+  "updatedAt": "2026-12-29T08:25:56.145Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -490,7 +490,7 @@
       "cart": [],
       "draftCheckout": {},
       "draftProduct": {},
-      "selectedCategoryId": null
+      "selectedCategoryId": "cat-home"
     },
     "telegram:admin": {
       "key": "telegram:admin",
@@ -892,6 +892,56 @@
         ]
       ],
       "createdAt": "2026-12-29T08:25:50.527Z"
+    },
+    {
+      "id": "msg-e29079a8",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "خانه و فضا",
+      "createdAt": "2026-12-29T08:25:56.145Z"
+    },
+    {
+      "id": "msg-18fa4ff1",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "خانه و فضا\nاشیای کاربردی روزمره و نورپردازی مینیمال\n\nتعداد 2 محصول در این دسته پیدا شد:",
+      "buttons": [
+        [
+          {
+            "text": "دم‌آوری قهوه",
+            "callbackData": "cat:cat-coffee"
+          },
+          {
+            "text": "روشنایی میز",
+            "callbackData": "cat:cat-lighting"
+          }
+        ],
+        [
+          {
+            "text": "ست دمی سرامیک دست‌ساز · ۷۹۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-coffee-set"
+          }
+        ],
+        [
+          {
+            "text": "چراغ رومیزی بلوط و کتان · ۱٬۶۹۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-lamp"
+          }
+        ],
+        [
+          {
+            "text": "بازگشت",
+            "callbackData": "shop:root"
+          },
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:25:56.145Z"
     }
   ]
 }
