@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:22:47.728Z",
+  "updatedAt": "2026-12-29T08:25:43.802Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -789,6 +789,45 @@
         ]
       ],
       "createdAt": "2026-12-29T08:22:47.728Z"
+    },
+    {
+      "id": "msg-eeef5aaa",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "/start",
+      "createdAt": "2026-12-29T08:25:43.801Z"
+    },
+    {
+      "id": "msg-0180a419",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "به استودیو بازارک خوش آمدید. دسته‌بندی‌ها را مرور کنید، محصول مورد نظر را به سبد خرید بیفزایید و با درگاه زرین‌پال یا کارت‌به‌کارت سفارش خود را ثبت کنید.",
+      "buttons": [
+        [
+          {
+            "text": "فروشگاه و دسته‌بندی‌ها",
+            "callbackData": "shop:root",
+            "style": "primary"
+          },
+          {
+            "text": "جستجو",
+            "callbackData": "search:start"
+          }
+        ],
+        [
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          },
+          {
+            "text": "سفارش‌های من",
+            "callbackData": "orders:list"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:25:43.802Z"
     }
   ]
 }
