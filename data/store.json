@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:28:02.188Z",
+  "updatedAt": "2026-12-29T08:28:43.461Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -24,7 +24,7 @@
     ],
     "deployTarget": "cloudflare",
     "storageMode": "github",
-    "githubRepo": "your-username/bazaarak-store-data",
+    "githubRepo": "hamid-mousavi/my-shop-data",
     "githubBranch": "main",
     "githubDataPath": "data/store.json",
     "webhookBaseUrl": "https://your-shop.workers.dev"
