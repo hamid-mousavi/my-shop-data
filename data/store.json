@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:28:26.223Z",
+  "updatedAt": "2026-12-29T09:29:40.792Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -1264,6 +1264,85 @@
         ]
       ],
       "createdAt": "2026-12-29T09:28:26.223Z"
+    },
+    {
+      "id": "msg-5c97fb90",
+      "platform": "telegram",
+      "role": "admin",
+      "sender": "user",
+      "text": "مدیریت محصولات",
+      "createdAt": "2026-12-29T09:29:40.791Z"
+    },
+    {
+      "id": "msg-f58df567",
+      "platform": "telegram",
+      "role": "admin",
+      "sender": "bot",
+      "text": "مدیریت محصولات (5 مورد):\n• ست دمی سرامیک دست‌ساز — ۷۹۰٬۰۰۰ تومان · موجودی 20 (فعال)\n• جاکارتی چرم طبیعی عسلی — ۶۴۰٬۰۰۰ تومان · موجودی 27 (فعال)\n• چراغ رومیزی بلوط و کتان — ۱٬۶۹۰٬۰۰۰ تومان · موجودی 8 (فعال)\n• هدفون بی‌سیم ذغالی استودیو — ۳٬۴۵۰٬۰۰۰ تومان · موجودی 11 (فعال)\n• قالب جامع مدیریت فروشگاه و مالی (دیجیتال) — ۲۹۰٬۰۰۰ تومان · موجودی نامحدود (فعال)",
+      "buttons": [
+        [
+          {
+            "text": "غیرفعال‌سازی ست دمی سرامیک ",
+            "callbackData": "adm:toggle:prod-coffee-set"
+          },
+          {
+            "text": "+۵ موجودی",
+            "callbackData": "adm:restock:prod-coffee-set"
+          }
+        ],
+        [
+          {
+            "text": "غیرفعال‌سازی جاکارتی چرم طب",
+            "callbackData": "adm:toggle:prod-wallet"
+          },
+          {
+            "text": "+۵ موجودی",
+            "callbackData": "adm:restock:prod-wallet"
+          }
+        ],
+        [
+          {
+            "text": "غیرفعال‌سازی چراغ رومیزی بل",
+            "callbackData": "adm:toggle:prod-lamp"
+          },
+          {
+            "text": "+۵ موجودی",
+            "callbackData": "adm:restock:prod-lamp"
+          }
+        ],
+        [
+          {
+            "text": "غیرفعال‌سازی هدفون بی‌سیم ذ",
+            "callbackData": "adm:toggle:prod-headphones"
+          },
+          {
+            "text": "+۵ موجودی",
+            "callbackData": "adm:restock:prod-headphones"
+          }
+        ],
+        [
+          {
+            "text": "غیرفعال‌سازی قالب جامع مدیر",
+            "callbackData": "adm:toggle:prod-notion-kit"
+          },
+          {
+            "text": "+۵ موجودی",
+            "callbackData": "adm:restock:prod-notion-kit"
+          }
+        ],
+        [
+          {
+            "text": "افزودن محصول جدید",
+            "callbackData": "adm:addprod",
+            "style": "primary"
+          },
+          {
+            "text": "بازگشت",
+            "callbackData": "adm:home"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T09:29:40.792Z"
     }
   ]
 }
