@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:21:44.624Z",
+  "updatedAt": "2026-12-29T08:22:25.717Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -672,6 +672,45 @@
       ],
       "receiptCode": "BZ-1046 · پیگیری 749302 · ۱,۲۷۵,۰۰۰ تومان",
       "createdAt": "2026-12-29T08:21:44.624Z"
+    },
+    {
+      "id": "msg-c59bf652",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "/start",
+      "createdAt": "2026-12-29T08:22:25.717Z"
+    },
+    {
+      "id": "msg-b2b43bda",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "به استودیو بازارک خوش آمدید. دسته‌بندی‌ها را مرور کنید، محصول مورد نظر را به سبد خرید بیفزایید و با درگاه زرین‌پال یا کارت‌به‌کارت سفارش خود را ثبت کنید.",
+      "buttons": [
+        [
+          {
+            "text": "فروشگاه و دسته‌بندی‌ها",
+            "callbackData": "shop:root",
+            "style": "primary"
+          },
+          {
+            "text": "جستجو",
+            "callbackData": "search:start"
+          }
+        ],
+        [
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          },
+          {
+            "text": "سفارش‌های من",
+            "callbackData": "orders:list"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:22:25.717Z"
     }
   ]
 }
