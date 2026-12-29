@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:28:43.461Z",
+  "updatedAt": "2026-12-29T08:29:49.422Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -16,11 +16,11 @@
     "bankName": "بانک ملی ایران",
     "supportUsername": "@bazaarak_support",
     "telegramEnabled": true,
-    "telegramBotUsername": "BazaarakDemoBot",
+    "telegramBotUsername": "bazarak_new_bot",
     "baleEnabled": true,
     "baleBotUsername": "bazaarak_shop_bot",
     "adminIds": [
-      "100200300"
+      "995046020"
     ],
     "deployTarget": "cloudflare",
     "storageMode": "github",
