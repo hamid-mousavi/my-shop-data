@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:27:52.387Z",
+  "updatedAt": "2026-12-29T09:28:14.259Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -1186,6 +1186,45 @@
         ]
       ],
       "createdAt": "2026-12-29T09:27:52.387Z"
+    },
+    {
+      "id": "msg-a670e8d8",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "سفارش‌های من",
+      "createdAt": "2026-12-29T09:28:14.259Z"
+    },
+    {
+      "id": "msg-2cc9cbdc",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "آخرین سفارش‌های شما:\n• BZ-1041 — ۸۵۵٬۰۰۰ تومان — پرداخت شده (کد پیگیری: 49281736)\n• BZ-1043 — ۳٬۴۵۰٬۰۰۰ تومان — پرداخت شده (کد پیگیری: 49289912)\n• BZ-1045 — ۲۹۰٬۰۰۰ تومان — پرداخت شده (کد پیگیری: 49294408)",
+      "buttons": [
+        [
+          {
+            "text": "فروشگاه و دسته‌بندی‌ها",
+            "callbackData": "shop:root",
+            "style": "primary"
+          },
+          {
+            "text": "جستجو",
+            "callbackData": "search:start"
+          }
+        ],
+        [
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          },
+          {
+            "text": "سفارش‌های من",
+            "callbackData": "orders:list"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T09:28:14.259Z"
     }
   ]
 }
