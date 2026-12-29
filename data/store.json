@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:30:29.144Z",
+  "updatedAt": "2026-12-29T09:06:44.973Z",
   "settings": {
     "storeName": "استودیو بازارک",
     "tagline": "کالاهای منتخب طراحی و دیجیتال",
@@ -981,6 +981,70 @@
         ]
       ],
       "createdAt": "2026-12-29T08:30:29.144Z"
+    },
+    {
+      "id": "msg-16322ebb",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "user",
+      "text": "فروشگاه و دسته‌بندی‌ها",
+      "createdAt": "2026-12-29T09:06:44.972Z"
+    },
+    {
+      "id": "msg-55d7b8a4",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "دسته‌بندی اصلی فروشگاه را انتخاب کنید:",
+      "buttons": [
+        [
+          {
+            "text": "خانه و فضا",
+            "callbackData": "cat:cat-home"
+          },
+          {
+            "text": "اکسسوری چرم",
+            "callbackData": "cat:cat-accessories"
+          }
+        ],
+        [
+          {
+            "text": "صوتی و دیجیتال",
+            "callbackData": "cat:cat-audio"
+          }
+        ],
+        [
+          {
+            "text": "ست دمی سرامیک دست‌ساز — ۷۹۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-coffee-set"
+          }
+        ],
+        [
+          {
+            "text": "جاکارتی چرم طبیعی عسلی — ۶۴۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-wallet"
+          }
+        ],
+        [
+          {
+            "text": "چراغ رومیزی بلوط و کتان — ۱٬۶۹۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-lamp"
+          }
+        ],
+        [
+          {
+            "text": "هدفون بی‌سیم ذغالی استودیو — ۳٬۴۵۰٬۰۰۰ تومان",
+            "callbackData": "prod:prod-headphones"
+          }
+        ],
+        [
+          {
+            "text": "بازگشت به منوی اصلی",
+            "callbackData": "home"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T09:06:44.973Z"
     }
   ]
 }
