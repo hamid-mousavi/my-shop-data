@@ -1,0 +1,677 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T08:21:44.624Z",
+  "settings": {
+    "storeName": "استودیو بازارک",
+    "tagline": "کالاهای منتخب طراحی و دیجیتال",
+    "welcomeMessage": "به استودیو بازارک خوش آمدید. دسته‌بندی‌ها را مرور کنید، محصول مورد نظر را به سبد خرید بیفزایید و با درگاه زرین‌پال یا کارت‌به‌کارت سفارش خود را ثبت کنید.",
+    "currency": "IRT",
+    "shippingFee": 65000,
+    "freeShippingThreshold": 1500000,
+    "zarinpalEnabled": true,
+    "zarinpalSandbox": true,
+    "cardEnabled": true,
+    "cardNumber": "6037-9975-0000-0000",
+    "cardHolderName": "نام صاحب حساب نمونه",
+    "bankName": "بانک ملی ایران",
+    "supportUsername": "@bazaarak_support",
+    "telegramEnabled": true,
+    "telegramBotUsername": "BazaarakDemoBot",
+    "baleEnabled": true,
+    "baleBotUsername": "bazaarak_shop_bot",
+    "adminIds": [
+      "100200300"
+    ],
+    "deployTarget": "cloudflare",
+    "storageMode": "github",
+    "githubRepo": "your-username/bazaarak-store-data",
+    "githubBranch": "main",
+    "githubDataPath": "data/store.json",
+    "webhookBaseUrl": "https://your-shop.workers.dev"
+  },
+  "categories": [
+    {
+      "id": "cat-home",
+      "name": "خانه و فضا",
+      "slug": "home-living",
+      "parentId": null,
+      "description": "اشیای کاربردی روزمره و نورپردازی مینیمال",
+      "order": 1,
+      "attributes": [
+        "جنس",
+        "رنگ",
+        "ساخت"
+      ],
+      "active": true
+    },
+    {
+      "id": "cat-coffee",
+      "name": "دم‌آوری قهوه",
+      "slug": "coffee-ware",
+      "parentId": "cat-home",
+      "description": "ست‌های سرامیکی دست‌ساز و ابزار دمی",
+      "order": 1,
+      "attributes": [
+        "جنس",
+        "ظرفیت",
+        "رنگ"
+      ],
+      "active": true
+    },
+    {
+      "id": "cat-lighting",
+      "name": "روشنایی میز",
+      "slug": "desk-lighting",
+      "parentId": "cat-home",
+      "description": "چراغ‌های رومیزی چوبی و کتان با نور گرم",
+      "order": 2,
+      "attributes": [
+        "پایه",
+        "رنگ نور",
+        "جنس شید"
+      ],
+      "active": true
+    },
+    {
+      "id": "cat-accessories",
+      "name": "اکسسوری چرم",
+      "slug": "leather-accessories",
+      "parentId": null,
+      "description": "محصولات چرم طبیعی دست‌دوز با دوام بالا",
+      "order": 2,
+      "attributes": [
+        "رنگ",
+        "نوع چرم",
+        "تعداد جای کارت"
+      ],
+      "active": true
+    },
+    {
+      "id": "cat-audio",
+      "name": "صوتی و دیجیتال",
+      "slug": "audio-digital",
+      "parentId": null,
+      "description": "تجهیزات صوتی مینیمال و محصولات دانلودی",
+      "order": 3,
+      "attributes": [
+        "اتصال",
+        "رنگ",
+        "ضمانت"
+      ],
+      "active": true
+    },
+    {
+      "id": "cat-digital-guides",
+      "name": "فایل و راهنما",
+      "slug": "digital-guides",
+      "parentId": "cat-audio",
+      "description": "کتابچه و قالب‌های آماده دانلود آنی",
+      "order": 1,
+      "attributes": [
+        "فرمت",
+        "زبان",
+        "حجم"
+      ],
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-coffee-set",
+      "title": "ست دمی سرامیک دست‌ساز",
+      "slug": "handmade-ceramic-coffee-set",
+      "description": "دریپر شیاردار و ماگ هم‌ست با لعاب مات کرم، مناسب دم‌آوری V60 و استفاده روزانه روی میز کار یا خانه.",
+      "categoryId": "cat-coffee",
+      "tags": [
+        "سرامیک",
+        "قهوه",
+        "دست‌ساز"
+      ],
+      "attributes": {
+        "جنس": "سرامیک لعاب مات",
+        "ظرفیت": "۲۵۰ میلی‌لیتر",
+        "رنگ": "کرم سنگی"
+      },
+      "basePrice": 890000,
+      "discountPrice": 790000,
+      "type": "physical",
+      "imageUrl": "/src/assets/images/product_ceramic_coffee_1798459531902.jpg",
+      "active": true,
+      "variants": [
+        {
+          "id": "var-coffee-cream",
+          "label": "کرم سنگی (۱ نفره)",
+          "sku": "COF-CRM-1",
+          "priceDelta": 0,
+          "stock": 14
+        },
+        {
+          "id": "var-coffee-dual",
+          "label": "ست ۲ نفره + سینی",
+          "sku": "COF-CRM-2",
+          "priceDelta": 420000,
+          "stock": 6
+        }
+      ],
+      "createdAt": "2026-12-04T11:05:00.000Z"
+    },
+    {
+      "id": "prod-wallet",
+      "title": "جاکارتی چرم طبیعی عسلی",
+      "slug": "cognac-leather-cardholder",
+      "description": "دوخته‌شده با دست از چرم گاوی گیاهی دباغی‌شده با ۴ شیار کارت و محفظه اسکناس تاشده.",
+      "categoryId": "cat-accessories",
+      "tags": [
+        "چرم",
+        "دست‌دوز",
+        "هدیه"
+      ],
+      "attributes": {
+        "رنگ": "عسلی کنیاک",
+        "نوع چرم": "گاوی تمام‌دانه",
+        "تعداد جای کارت": "۴ عدد"
+      },
+      "basePrice": 640000,
+      "type": "physical",
+      "imageUrl": "/src/assets/images/product_leather_wallet_1798459531524.jpg",
+      "active": true,
+      "variants": [
+        {
+          "id": "var-wal-cognac",
+          "label": "عسلی",
+          "sku": "WAL-COG",
+          "priceDelta": 0,
+          "stock": 19
+        },
+        {
+          "id": "var-wal-espresso",
+          "label": "قهوه‌ای تیره",
+          "sku": "WAL-ESP",
+          "priceDelta": 0,
+          "stock": 8
+        }
+      ],
+      "createdAt": "2026-12-09T14:40:00.000Z"
+    },
+    {
+      "id": "prod-lamp",
+      "title": "چراغ رومیزی بلوط و کتان",
+      "slug": "oak-linen-desk-lamp",
+      "description": "پایه استوانه‌ای چوب بلوط پرداخت‌شده به همراه شید پارچه کتان بافت‌درشت و لامپ گرم کم‌مصرف.",
+      "categoryId": "cat-lighting",
+      "tags": [
+        "نورپردازی",
+        "چوب",
+        "مینیمال"
+      ],
+      "attributes": {
+        "پایه": "چوب بلوط طبیعی",
+        "رنگ نور": "آفتابی ۲۷۰۰K",
+        "جنس شید": "کتان بافت‌دار"
+      },
+      "basePrice": 1850000,
+      "discountPrice": 1690000,
+      "type": "physical",
+      "imageUrl": "/src/assets/images/product_desk_lamp_1798459533829.jpg",
+      "active": true,
+      "variants": [
+        {
+          "id": "var-lamp-std",
+          "label": "استاندارد (ارتفاع ۳۶ سانت)",
+          "sku": "LMP-OAK-S",
+          "priceDelta": 0,
+          "stock": 5
+        },
+        {
+          "id": "var-lamp-dim",
+          "label": "مدل دیمردار لمسی",
+          "sku": "LMP-OAK-D",
+          "priceDelta": 290000,
+          "stock": 3
+        }
+      ],
+      "createdAt": "2026-12-11T09:06:00.000Z"
+    },
+    {
+      "id": "prod-headphones",
+      "title": "هدفون بی‌سیم ذغالی استودیو",
+      "slug": "matte-charcoal-wireless-headphones",
+      "description": "طراحی سبک و مینیمال با حذف نویز فعال، باتری ۴۲ ساعته و بالشتک‌های نرم چرمی برای کار طولانی.",
+      "categoryId": "cat-audio",
+      "tags": [
+        "صوتی",
+        "بلوتوث",
+        "بی‌سیم"
+      ],
+      "attributes": {
+        "اتصال": "بلوتوث ۵.۳ + AUX",
+        "رنگ": "ذغالی مات",
+        "ضمانت": "۱۲ ماه تعویض"
+      },
+      "basePrice": 3450000,
+      "type": "physical",
+      "imageUrl": "/src/assets/images/product_headphones_1798459532667.jpg",
+      "active": true,
+      "variants": [
+        {
+          "id": "var-hp-charcoal",
+          "label": "ذغالی مات",
+          "sku": "AUD-HP-BLK",
+          "priceDelta": 0,
+          "stock": 9
+        },
+        {
+          "id": "var-hp-stone",
+          "label": "طوسی سنگی",
+          "sku": "AUD-HP-GRY",
+          "priceDelta": 150000,
+          "stock": 2
+        }
+      ],
+      "createdAt": "2026-12-15T16:58:00.000Z"
+    },
+    {
+      "id": "prod-notion-kit",
+      "title": "قالب جامع مدیریت فروشگاه و مالی (دیجیتال)",
+      "slug": "digital-shop-finance-kit",
+      "description": "مجموعه قالب‌های اکسل، نوشن و چک‌لیست قیمت‌گذاری برای فروشگاه‌های آنلاین و ربات‌محور. ارسال آنی لینک دانلود پس از پرداخت.",
+      "categoryId": "cat-digital-guides",
+      "tags": [
+        "دیجیتال",
+        "مالی",
+        "دانلود آنی"
+      ],
+      "attributes": {
+        "فرمت": "PDF + XLSX + Notion",
+        "زبان": "فارسی",
+        "حجم": "۱۸ مگابایت"
+      },
+      "basePrice": 290000,
+      "type": "digital",
+      "active": true,
+      "variants": [
+        {
+          "id": "var-kit-personal",
+          "label": "نسخه شخصی",
+          "sku": "DIG-KIT-1",
+          "priceDelta": 0,
+          "stock": 99
+        },
+        {
+          "id": "var-kit-team",
+          "label": "نسخه تیمی + به‌روزرسانی",
+          "sku": "DIG-KIT-2",
+          "priceDelta": 190000,
+          "stock": 99
+        }
+      ],
+      "createdAt": "2026-12-19T12:50:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "orderCode": "BZ-1041",
+      "platform": "telegram",
+      "customerName": "مهدی رضایی",
+      "customerHandle": "@mehdi_r",
+      "customerPhone": "09123456789",
+      "shippingAddress": "تهران، یوسف‌آباد، پلاک ۴۲",
+      "items": [
+        {
+          "productId": "prod-coffee-set",
+          "variantId": "var-coffee-cream",
+          "title": "ست دمی سرامیک دست‌ساز",
+          "variantLabel": "کرم سنگی (۱ نفره)",
+          "categoryId": "cat-coffee",
+          "unitPrice": 790000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 790000,
+      "shippingFee": 65000,
+      "totalAmount": 855000,
+      "paymentMethod": "zarinpal",
+      "status": "paid",
+      "authority": "S00000000000000000000000000001041",
+      "refId": "49281736",
+      "createdAt": "2026-12-23T11:42:00.000Z",
+      "updatedAt": "2026-12-23T11:42:00.000Z"
+    },
+    {
+      "id": "ord-1002",
+      "orderCode": "BZ-1042",
+      "platform": "bale",
+      "customerName": "سارا کاظمی",
+      "customerHandle": "@sara_kz",
+      "customerPhone": "09129876543",
+      "shippingAddress": "اصفهان، خیابان نظر شرقی، واحد ۶",
+      "items": [
+        {
+          "productId": "prod-lamp",
+          "variantId": "var-lamp-std",
+          "title": "چراغ رومیزی بلوط و کتان",
+          "variantLabel": "استاندارد (ارتفاع ۳۶ سانت)",
+          "categoryId": "cat-lighting",
+          "unitPrice": 1690000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 1690000,
+      "shippingFee": 0,
+      "totalAmount": 1690000,
+      "paymentMethod": "card",
+      "status": "shipped",
+      "receiptNote": "پیگیری کارت: 883219 — بانک سامان",
+      "createdAt": "2026-12-24T15:25:00.000Z",
+      "updatedAt": "2026-12-25T10:08:00.000Z"
+    },
+    {
+      "id": "ord-1003",
+      "orderCode": "BZ-1043",
+      "platform": "telegram",
+      "customerName": "نیما مرادی",
+      "customerHandle": "@nima_m",
+      "customerPhone": "09351112233",
+      "shippingAddress": "شیراز، معالی‌آباد، ساختمان سرو",
+      "items": [
+        {
+          "productId": "prod-headphones",
+          "variantId": "var-hp-charcoal",
+          "title": "هدفون بی‌سیم ذغالی استودیو",
+          "variantLabel": "ذغالی مات",
+          "categoryId": "cat-audio",
+          "unitPrice": 3450000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 3450000,
+      "shippingFee": 0,
+      "totalAmount": 3450000,
+      "paymentMethod": "zarinpal",
+      "status": "paid",
+      "authority": "S00000000000000000000000000001043",
+      "refId": "49289912",
+      "createdAt": "2026-12-26T18:51:00.000Z",
+      "updatedAt": "2026-12-26T18:51:00.000Z"
+    },
+    {
+      "id": "ord-1004",
+      "orderCode": "BZ-1044",
+      "platform": "bale",
+      "customerName": "الهام شریفی",
+      "customerHandle": "@elham_sh",
+      "customerPhone": "09134445566",
+      "shippingAddress": "کرج، عظیمیه، میدان مهران",
+      "items": [
+        {
+          "productId": "prod-wallet",
+          "variantId": "var-wal-cognac",
+          "title": "جاکارتی چرم طبیعی عسلی",
+          "variantLabel": "عسلی",
+          "categoryId": "cat-accessories",
+          "unitPrice": 640000,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 1280000,
+      "shippingFee": 65000,
+      "totalAmount": 1345000,
+      "paymentMethod": "card",
+      "status": "paid",
+      "receiptNote": "پیگیری کارت: 551024 — بانک ملت",
+      "createdAt": "2026-12-27T13:34:00.000Z",
+      "updatedAt": "2026-12-27T14:34:00.000Z"
+    },
+    {
+      "id": "ord-1005",
+      "orderCode": "BZ-1045",
+      "platform": "telegram",
+      "customerName": "پویا اکبری",
+      "customerHandle": "@pouya_a",
+      "customerPhone": "09192223344",
+      "shippingAddress": "دانلود آنی (محصول دیجیتال)",
+      "items": [
+        {
+          "productId": "prod-notion-kit",
+          "variantId": "var-kit-personal",
+          "title": "قالب جامع مدیریت فروشگاه و مالی (دیجیتال)",
+          "variantLabel": "نسخه شخصی",
+          "categoryId": "cat-digital-guides",
+          "unitPrice": 290000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 290000,
+      "shippingFee": 0,
+      "totalAmount": 290000,
+      "paymentMethod": "zarinpal",
+      "status": "paid",
+      "authority": "S00000000000000000000000000001045",
+      "refId": "49294408",
+      "createdAt": "2026-12-28T10:17:00.000Z",
+      "updatedAt": "2026-12-28T10:17:00.000Z"
+    },
+    {
+      "id": "ord-1006",
+      "orderCode": "BZ-1046",
+      "platform": "bale",
+      "customerName": "زهرا نجفی",
+      "customerHandle": "@zahra_n",
+      "customerPhone": "09153338899",
+      "shippingAddress": "مشهد، بلوار سجاد، پلاک ۱۵",
+      "items": [
+        {
+          "productId": "prod-coffee-set",
+          "variantId": "var-coffee-dual",
+          "title": "ست دمی سرامیک دست‌ساز",
+          "variantLabel": "ست ۲ نفره + سینی",
+          "categoryId": "cat-coffee",
+          "unitPrice": 1210000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 1210000,
+      "shippingFee": 65000,
+      "totalAmount": 1275000,
+      "paymentMethod": "card",
+      "status": "awaiting_approval",
+      "receiptNote": "شماره پیگیری: 749302 — انتقال از بانک پاسارگاد به مبلغ ۱,۲۷۵,۰۰۰ تومان",
+      "createdAt": "2026-12-29T09:00:00.000Z",
+      "updatedAt": "2026-12-29T09:00:00.000Z"
+    }
+  ],
+  "sessions": {
+    "telegram:customer": {
+      "key": "telegram:customer",
+      "platform": "telegram",
+      "role": "customer",
+      "step": "idle",
+      "cart": [],
+      "draftCheckout": {},
+      "draftProduct": {},
+      "selectedCategoryId": null
+    },
+    "telegram:admin": {
+      "key": "telegram:admin",
+      "platform": "telegram",
+      "role": "admin",
+      "step": "idle",
+      "cart": [],
+      "draftCheckout": {},
+      "draftProduct": {},
+      "selectedCategoryId": null
+    },
+    "bale:customer": {
+      "key": "bale:customer",
+      "platform": "bale",
+      "role": "customer",
+      "step": "idle",
+      "cart": [],
+      "draftCheckout": {},
+      "draftProduct": {},
+      "selectedCategoryId": null
+    },
+    "bale:admin": {
+      "key": "bale:admin",
+      "platform": "bale",
+      "role": "admin",
+      "step": "idle",
+      "cart": [],
+      "draftCheckout": {},
+      "draftProduct": {},
+      "selectedCategoryId": null
+    }
+  },
+  "messages": [
+    {
+      "id": "msg-init-tg-c",
+      "platform": "telegram",
+      "role": "customer",
+      "sender": "bot",
+      "text": "به استودیو بازارک خوش آمدید. دسته‌بندی‌ها را مرور کنید، محصول مورد نظر را به سبد خرید بیفزایید و با درگاه زرین‌پال یا کارت‌به‌کارت سفارش خود را ثبت کنید.\n\nاز منوی زیر یکی از بخش‌ها را انتخاب کنید:",
+      "buttons": [
+        [
+          {
+            "text": "فروشگاه و دسته‌بندی‌ها",
+            "callbackData": "shop:root",
+            "style": "primary"
+          },
+          {
+            "text": "جستجو",
+            "callbackData": "search:start"
+          }
+        ],
+        [
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          },
+          {
+            "text": "سفارش‌های من",
+            "callbackData": "orders:list"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:21:44.624Z"
+    },
+    {
+      "id": "msg-init-bale-c",
+      "platform": "bale",
+      "role": "customer",
+      "sender": "bot",
+      "text": "به استودیو بازارک خوش آمدید. دسته‌بندی‌ها را مرور کنید، محصول مورد نظر را به سبد خرید بیفزایید و با درگاه زرین‌پال یا کارت‌به‌کارت سفارش خود را ثبت کنید.\n\n(متصل به API بله · tapi.bale.ai)",
+      "buttons": [
+        [
+          {
+            "text": "فروشگاه و دسته‌بندی‌ها",
+            "callbackData": "shop:root",
+            "style": "primary"
+          },
+          {
+            "text": "جستجو",
+            "callbackData": "search:start"
+          }
+        ],
+        [
+          {
+            "text": "سبد خرید",
+            "callbackData": "cart:view"
+          },
+          {
+            "text": "سفارش‌های من",
+            "callbackData": "orders:list"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:21:44.624Z"
+    },
+    {
+      "id": "msg-init-tg-a",
+      "platform": "telegram",
+      "role": "admin",
+      "sender": "bot",
+      "text": "پنل مدیریت فروشگاه آماده است. اعلان سفارش‌های جدید و رسیدهای کارت‌به‌کارت همین‌جا ارسال می‌شوند.",
+      "buttons": [
+        [
+          {
+            "text": "رسیدهای در انتظار تایید",
+            "callbackData": "adm:pending",
+            "style": "primary"
+          },
+          {
+            "text": "گزارش فروش",
+            "callbackData": "adm:report"
+          }
+        ],
+        [
+          {
+            "text": "مدیریت محصولات",
+            "callbackData": "adm:products"
+          },
+          {
+            "text": "افزودن محصول",
+            "callbackData": "adm:addprod"
+          }
+        ],
+        [
+          {
+            "text": "افزودن دسته‌بندی",
+            "callbackData": "adm:addcat"
+          }
+        ]
+      ],
+      "createdAt": "2026-12-29T08:21:44.624Z"
+    },
+    {
+      "id": "msg-init-bale-a",
+      "platform": "bale",
+      "role": "admin",
+      "sender": "bot",
+      "text": "پنل مدیریت فروشگاه بله فعال است. یک سفارش کارت‌به‌کارت (BZ-1046) منتظر تایید رسید است.",
+      "buttons": [
+        [
+          {
+            "text": "تایید BZ-1046",
+            "callbackData": "adm:approve:ord-1006",
+            "style": "success"
+          },
+          {
+            "text": "رد BZ-1046",
+            "callbackData": "adm:reject:ord-1006",
+            "style": "danger"
+          }
+        ],
+        [
+          {
+            "text": "رسیدهای در انتظار تایید",
+            "callbackData": "adm:pending",
+            "style": "primary"
+          },
+          {
+            "text": "گزارش فروش",
+            "callbackData": "adm:report"
+          }
+        ],
+        [
+          {
+            "text": "مدیریت محصولات",
+            "callbackData": "adm:products"
+          },
+          {
+            "text": "افزودن محصول",
+            "callbackData": "adm:addprod"
+          }
+        ],
+        [
+          {
+            "text": "افزودن دسته‌بندی",
+            "callbackData": "adm:addcat"
+          }
+        ]
+      ],
+      "receiptCode": "BZ-1046 · پیگیری 749302 · ۱,۲۷۵,۰۰۰ تومان",
+      "createdAt": "2026-12-29T08:21:44.624Z"
+    }
+  ]
+}
